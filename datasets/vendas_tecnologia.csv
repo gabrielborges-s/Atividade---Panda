@@ -1,0 +1,21 @@
+data,produto,categoria,regiao,quantidade,valor_unitario,valor_total
+2026-11-01,Notebook Dell Inspiron,Computadores,Sudeste,2,4200.0,8400.0
+2026-11-02,Mouse Logitech G203,Periféricos,Sul,8,149.9,1199.2
+2026-11-03,Monitor LG 27,Monitores,Sudeste,3,1350.0,4050.0
+2026-11-04,Teclado Mecânico Redragon,Periféricos,Nordeste,5,320.0,1600.0
+2026-11-05,Headset HyperX Cloud,Áudio,Centro-Oeste,4,410.0,1640.0
+2026-11-06,Notebook Lenovo IdeaPad,Computadores,Sudeste,1,3890.0,3890.0
+2026-11-07,SSD Kingston 1TB,Armazenamento,Sul,6,480.0,2880.0
+2026-11-08,Webcam Logitech C920,Periféricos,Norte,4,260.0,1040.0
+2026-11-09,Mousepad Gamer XL,Acessórios,Sudeste,12,65.0,780.0
+2026-11-10,Cadeira Escritório,Móveis,Sul,2,1290.0,2580.0
+2026-11-11,Notebook Dell Inspiron,Computadores,Nordeste,3,4200.0,12600.0
+2026-11-12,Monitor Samsung 24,Monitores,Sudeste,4,890.0,3560.0
+2026-11-13,Teclado Mecânico Redragon,Periféricos,Sul,6,320.0,1920.0
+2026-11-14,Mouse Logitech G203,Periféricos,Centro-Oeste,10,149.9,1499.0
+2026-11-15,SSD Kingston 1TB,Armazenamento,Sudeste,5,480.0,2400.0
+2026-11-16,Headset HyperX Cloud,Áudio,Norte,3,410.0,1230.0
+2026-11-17,Notebook Lenovo IdeaPad,Computadores,Sul,2,3890.0,7780.0
+2026-11-18,Webcam Logitech C920,Periféricos,Sudeste,5,260.0,1300.0
+2026-11-19,Monitor LG 27,Monitores,Nordeste,2,1350.0,2700.0
+2026-11-20,Cadeira Escritório,Móveis,Sudeste,1,1290.0,1290.0
